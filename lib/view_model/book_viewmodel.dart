@@ -8,11 +8,11 @@ import 'package:uuid/uuid.dart';
 final authorListProvider = Provider<List<AuthorModel>>((ref) {
   final uuid = Uuid();
   return [
-    AuthorModel(authorId: uuid.v4(), authorName: 'J.K. Rowling'),
-    AuthorModel(authorId: uuid.v4(), authorName: 'George R.R. Martin'),
-    AuthorModel(authorId: uuid.v4(), authorName: 'Stephen King'),
-    AuthorModel(authorId: uuid.v4(), authorName: 'Agatha Christie'),
-    AuthorModel(authorId: uuid.v4(), authorName: 'Leo Tolstoy'),
+    AuthorModel(authorId: uuid.v4(), authorName: 'Bhanubhakta Acharya'),
+    AuthorModel(authorId: uuid.v4(), authorName: 'Amar Neupane'),
+    AuthorModel(authorId: uuid.v4(), authorName: 'Laxmi Prasad Devkota'),
+    AuthorModel(authorId: uuid.v4(), authorName: 'Parijaat'),
+    AuthorModel(authorId: uuid.v4(), authorName: 'Jhamak Kumari Ghimire'),
   ];
 });
 

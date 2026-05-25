@@ -1,3 +1,4 @@
+
 import 'package:classworkfive/models/auther_model.dart';
 import 'package:classworkfive/view_model/book_viewmodel.dart';
 import 'package:flutter/material.dart';
@@ -79,9 +80,9 @@ class _BookScreenState extends ConsumerState<BookScreen> {
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
             colors: [
-              Colors.indigo.shade900,
-              Colors.indigo.shade500,
-              Colors.blue.shade300,
+              const Color.fromARGB(255, 220, 207, 23),
+              const Color.fromARGB(255, 131, 152, 25),
+              const Color.fromARGB(255, 169, 184, 55),
             ],
           ),
         ),
@@ -95,15 +96,13 @@ class _BookScreenState extends ConsumerState<BookScreen> {
                   padding: const EdgeInsets.all(12.0),
                   child: Row(
                     children: [
-                      IconButton(
-                        onPressed: () => Navigator.pop(context),
-                        icon:Icon(Icons.arrow_back, color: Colors.white),
-                      ),
-                      SizedBox(width: 8),
-                      Text(
-                        'Classwork 5 Hamro Books',
-                        style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white,fontWeight: FontWeight.bold,
-                            ),
+                      
+                      Center(
+                        child: Text(
+                          'Books Screen',
+                          style: Theme.of(context).textTheme.headlineSmall?.copyWith(color: Colors.white,fontWeight: FontWeight.bold,
+                              ),
+                        ),
                       ),
                     ],
                   ),
@@ -140,7 +139,7 @@ class _BookScreenState extends ConsumerState<BookScreen> {
                           keyboardType:TextInputType.numberWithOptions(
                               decimal: true),
                           decoration: _inputDecoration(
-                              'Book Price', 'Enter price', Icons.attach_money),
+                              'Book Price', 'Enter price', Icons.money),
                           validator: (v) {
                             if (v == null || v.trim().isEmpty) {
                               return 'Please enter price';
@@ -154,7 +153,7 @@ class _BookScreenState extends ConsumerState<BookScreen> {
                         SizedBox(height: 16),
                         DropdownButtonFormField<AuthorModel>(
                           initialValue: _selectedAuthor,
-                          dropdownColor: Colors.indigo.shade700,
+                          dropdownColor: const Color.fromARGB(255, 188, 219, 75),
                           style:TextStyle(color: Colors.white),
                           decoration: _inputDecoration(
                               'Author', 'Select author', Icons.person),
@@ -192,12 +191,12 @@ class _BookScreenState extends ConsumerState<BookScreen> {
                             label: Text(
                                 bookState.isLoading ? 'Adding...' : 'Add Book'),
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: Colors.green,
+                              backgroundColor: const Color.fromARGB(255, 199, 20, 20),
                               foregroundColor: Colors.white,
                               padding:
                                   const EdgeInsets.symmetric(vertical: 16),
                               shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(12),
+                                borderRadius: BorderRadius.circular(8),
                               ),
                             ),
                           ),
@@ -209,11 +208,11 @@ class _BookScreenState extends ConsumerState<BookScreen> {
                                 child: Center(
                                   child: Column(
                                     children: [
-                                      Icon(Icons.menu_book_outlined,
+                                      Icon(Icons.book,
                                           color: Colors.white38, size: 64),
                                       SizedBox(height: 12),
                                       Text(
-                                        'No Books Added Yet',
+                                        'No Books ',
                                         style:TextStyle(color: Colors.white54,fontSize: 16),
                                       ),
                                     ],
